@@ -23,6 +23,7 @@ Former penetration tester & security tool developer.
 
 
 ## Featured Build projects
+- **[AgentStats](https://github.com/nelson960/AgentStats)** - See what your AI agents are actually doing on your Mac, in real time.
 - **[Ava](https://github.com/nelson960/Ava)** - Ava is a realtime conversational character (Voice agent)
 - **[Bird-Eval](https://github.com/nelson960/Bird-Eval)** - Evaluation tool for models and agents
 - **[Insight_app](https://github.com/nelson960/Insight_app)** — Privacy-first local RAG 
